@@ -25,8 +25,7 @@ Account deletion is not immediate.
 If you cannot access your WalletM8 account, you may request deletion by email.
 
 Send an email to:
-
-m.floridi@hotmail.com
+walletm8.app@gmail.com
 
 Use the subject:
 
